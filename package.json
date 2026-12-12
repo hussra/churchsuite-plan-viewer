@@ -40,7 +40,7 @@
         "node-loader": "^2.1.0",
         "original-fs": "^1.2.0",
         "style-loader": "^4.0.0",
-        "webpack": "^5.112.2"
+        "webpack": "^5.113.0"
     },
     "dependencies": {
         "@alenaksu/json-viewer": "^2.1.2",
