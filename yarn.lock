@@ -2354,13 +2354,13 @@ __metadata:
     globals: "npm:^17.13.0"
     html-loader: "npm:^5.1.0"
     jsdom: "npm:31.2.0"
-    liquidjs: "npm:^10.30.0"
+    liquidjs: "npm:^10.31.0"
     nanoid: "npm:^6.0.2"
     node-loader: "npm:^2.1.0"
     original-fs: "npm:^1.2.0"
     style-loader: "npm:^4.0.0"
     to-valid-identifier: "npm:^1.0.0"
-    undici: "npm:^8.12.3"
+    undici: "npm:^8.14.1"
     webpack: "npm:^5.112.2"
   languageName: unknown
   linkType: soft
@@ -4866,15 +4866,15 @@ __metadata:
   languageName: node
   linkType: hard
 
-"liquidjs@npm:^10.30.0":
-  version: 10.30.0
-  resolution: "liquidjs@npm:10.30.0"
+"liquidjs@npm:^10.31.0":
+  version: 10.31.0
+  resolution: "liquidjs@npm:10.31.0"
   dependencies:
     commander: "npm:^10.0.0"
   bin:
     liquid: bin/liquid.js
     liquidjs: bin/liquid.js
-  checksum: 10c0/b1efdc4d1ef851aad2b931de032b4ba76a23fabd5a833a80199c250ed4fdfa1b2981f77455dce9fcee2d5da2df2feb7dc0a4f3d2acb80f0cade87dd314dc29ad
+  checksum: 10c0/dd622a22fbdbfabe98454a61aac663497e48c90bc8b0debab6153f430ddd05ec399970be38b9d9ea231160c7dc13a5666923c254b4f831908037e7b36cbb5d1a
   languageName: node
   linkType: hard
 
@@ -7318,13 +7318,6 @@ __metadata:
   version: 7.25.0
   resolution: "undici@npm:7.25.0"
   checksum: 10c0/02a0b45dc14eb91bc488948750232450fe52f27a6b08086d6ac6736bb47908d600fe3a96d346f12eab24729c782e5c2f693bc8e8eca6696d4e4c09b1ed4cb4ec
-  languageName: node
-  linkType: hard
-
-"undici@npm:^8.12.3":
-  version: 8.12.3
-  resolution: "undici@npm:8.12.3"
-  checksum: 10c0/714919e62b4160eea195fb35c7f5c4907235741e47bfde8a014ac58f6d24df13434e23400d7f48e2c455fd2b259d27f07fce514f04a5b4e99936ba62cbc4bb71
   languageName: node
   linkType: hard
 
