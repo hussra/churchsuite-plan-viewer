@@ -63,7 +63,13 @@
         "undici": "^8.14.1"
     },
     "resolutions": {
-        "extract-zip": "npm:@electron-internal/extract-zip@1.0.3"
+        "extract-zip": "npm:@electron-internal/extract-zip@1.0.3",
+        "cross-spawn": "^7.1.1",
+        "tar": "^8.0.2",
+        "proxy-address": "^2.0.8",
+        "websocket-driver": "^0.7.5",
+        "@xmldom/xmldom": "^0.8.15",
+        "brace-expansion@npm:^1.1.7": "npm:brace-expansion@1.1.21"
     },
     "packageManager": "yarn@4.18.1"
 }
