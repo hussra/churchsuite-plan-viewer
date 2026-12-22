@@ -69,8 +69,7 @@
         "parse5@npm:^7.1.2": "^8.1.1",
         "tar": "^8.0.2",
         "uuid": "^14.0.0",
-        "websocket-driver": "^0.8.3",
-        "@xmldom/xmldom": "^0.8.15"
+        "websocket-driver": "^0.8.3"
     },
     "packageManager": "yarn@4.18.1"
 }
