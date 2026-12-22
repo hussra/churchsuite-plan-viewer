@@ -2141,6 +2141,13 @@ __metadata:
   languageName: node
   linkType: hard
 
+"character-entities@npm:^2.0.2":
+  version: 2.0.2
+  resolution: "character-entities@npm:2.0.2"
+  checksum: 10c0/b0c645a45bcc90ff24f0e0140f4875a8436b8ef13b6bcd31ec02cfb2ca502b680362aa95386f7815bdc04b6464d48cf191210b3840d7c04241a149ede591a308
+  languageName: node
+  linkType: hard
+
 "chokidar@npm:^3.6.0":
   version: 3.6.0
   resolution: "chokidar@npm:3.6.0"
@@ -2194,24 +2201,24 @@ __metadata:
     copy-webpack-plugin: "npm:^14.0.0"
     cross-env: "npm:^10.1.0"
     css-loader: "npm:^7.1.5"
-    dompurify: "npm:^3.5.1"
-    electron: "npm:^44.12.2"
+    dompurify: "npm:^3.5.2"
+    electron: "npm:^44.13.3"
     electron-log: "npm:^5.4.4"
     electron-squirrel-startup: "npm:^1.0.1"
     electron-store: "npm:^12.0.0"
     eslint: "npm:^10.17.0"
     eslint-webpack-plugin: "npm:^6.0.0"
-    globals: "npm:^17.15.0"
+    globals: "npm:^17.15.1"
     html-loader: "npm:^5.1.0"
-    jsdom: "npm:31.2.0"
-    liquidjs: "npm:^10.31.0"
+    jsdom: "npm:31.3.0"
+    liquidjs: "npm:^10.31.1"
     nanoid: "npm:^6.0.2"
     node-loader: "npm:^2.1.0"
     original-fs: "npm:^1.2.0"
     style-loader: "npm:^4.0.0"
     to-valid-identifier: "npm:^1.0.0"
     undici: "npm:^8.14.1"
-    webpack: "npm:^5.113.0"
+    webpack: "npm:^5.114.2"
   languageName: unknown
   linkType: soft
 
@@ -2707,15 +2714,15 @@ __metadata:
   languageName: node
   linkType: hard
 
-"dompurify@npm:^3.5.1":
-  version: 3.5.1
-  resolution: "dompurify@npm:3.5.1"
+"dompurify@npm:^3.5.2":
+  version: 3.5.2
+  resolution: "dompurify@npm:3.5.2"
   dependencies:
     "@types/trusted-types": "npm:^2.0.7"
   dependenciesMeta:
     "@types/trusted-types":
       optional: true
-  checksum: 10c0/5c61504ed2f7ecb45b5f095926dcc0df1fd1115874269707b7c1adf72a12d30a94b6a8a3d5696822b7e0aa8e85e1da1322b0d86d1f7f7050ad486403cd5a1d81
+  checksum: 10c0/58f591f15cda318f66917d35844ec119b99e00d03b0f3d1de28caf9f36baa36462fdc70199e1bdad321b7a6cce91db6197f7ea50d58292f9cf76de0ecc0c816c
   languageName: node
   linkType: hard
 
@@ -2898,9 +2905,9 @@ __metadata:
   languageName: node
   linkType: hard
 
-"electron@npm:^44.12.2":
-  version: 44.12.2
-  resolution: "electron@npm:44.12.2"
+"electron@npm:^44.13.3":
+  version: 44.13.3
+  resolution: "electron@npm:44.13.3"
   dependencies:
     "@electron-internal/extract-zip": "npm:^1.0.1"
     "@electron/get": "npm:^5.0.0"
@@ -2908,7 +2915,7 @@ __metadata:
   bin:
     electron: cli.js
     install-electron: install.js
-  checksum: 10c0/b1dbad79f494d3070450d4d24d750e3e1b0b388f03eea3d33e615d03e1ec3e90b3d0dd4430d1d8759a10e15efe611b0050745f126f940db470d7d3b7171cdba4
+  checksum: 10c0/2fa72d1142aa36a7a4841be4d481cad262abafd9902ff4e340e512079ce15b7023067fec617c77f96046d38bd51918ab36f56c499afe0ad0d9e1e1971cdab2e2
   languageName: node
   linkType: hard
 
@@ -3686,10 +3693,10 @@ __metadata:
   languageName: node
   linkType: hard
 
-"globals@npm:^17.15.0":
-  version: 17.15.0
-  resolution: "globals@npm:17.15.0"
-  checksum: 10c0/c1999d652518ee87f669ca409cfa136be56eba954a5a88be76c4612bd6aa482746c50a67389904da05e20ca00fe432233989c91fb7724fff3ac26ba4e06eb20e
+"globals@npm:^17.15.1":
+  version: 17.15.1
+  resolution: "globals@npm:17.15.1"
+  checksum: 10c0/6b2c5e6495cfb2fbf22c4e72d0f947a84085868caf06f7dc366f25882324482f1eecccc211a9d75e01d8e6831aae9462fd4e345ae51845d8cb5aa828fc39f753
   languageName: node
   linkType: hard
 
@@ -4357,13 +4364,14 @@ __metadata:
   languageName: node
   linkType: hard
 
-"jsdom@npm:31.2.0":
-  version: 31.2.0
-  resolution: "jsdom@npm:31.2.0"
+"jsdom@npm:31.3.0":
+  version: 31.3.0
+  resolution: "jsdom@npm:31.3.0"
   dependencies:
     "@exodus/bytes": "npm:^1.16.0"
     bcp-47: "npm:^3.0.1"
     bcp-47-match: "npm:^3.0.0"
+    character-entities: "npm:^2.0.2"
     data-urls: "npm:^8.0.0"
     decimal.js: "npm:^10.6.0"
     html-encoding-sniffer: "npm:^7.0.0"
@@ -4372,19 +4380,19 @@ __metadata:
     parse5: "npm:^8.1.1"
     parse5-parser-stream: "npm:^8.1.1"
     saxes: "npm:^6.0.0"
-    tough-cookie: "npm:^6.1.0"
+    tough-cookie: "npm:^6.1.1"
     undici: "npm:^8.14.1"
     w3c-xmlserializer: "npm:^6.0.0"
     webidl-conversions: "npm:^8.0.1"
     whatwg-mimetype: "npm:^5.0.0"
-    whatwg-url: "npm:^17.3.1"
+    whatwg-url: "npm:^17.3.2"
     xml-name-validator: "npm:^5.0.0"
   peerDependencies:
     "@napi-rs/canvas": ^1.0.13
   peerDependenciesMeta:
     "@napi-rs/canvas":
       optional: true
-  checksum: 10c0/8519d9cff28a24d608702f04e4966e28208f9fa3c32cc79b1357551dbba4d8bb5955b13b7a629cf445e1d77a20d30723a0bfa9c622293ef2c33dc5c220c96d5c
+  checksum: 10c0/c08a6eb0554796cbaadd7a37eeff97d0be6164ed95b3c05f9fa01fb15f015fb41646909f89a5df94e1c6d570e277db3c1137a41cfa9ad6d66bc8c6cd30c48b4a
   languageName: node
   linkType: hard
 
@@ -4500,15 +4508,15 @@ __metadata:
   languageName: node
   linkType: hard
 
-"liquidjs@npm:^10.31.0":
-  version: 10.31.0
-  resolution: "liquidjs@npm:10.31.0"
+"liquidjs@npm:^10.31.1":
+  version: 10.31.1
+  resolution: "liquidjs@npm:10.31.1"
   dependencies:
     commander: "npm:^10.0.0"
   bin:
     liquid: bin/liquid.js
     liquidjs: bin/liquid.js
-  checksum: 10c0/dd622a22fbdbfabe98454a61aac663497e48c90bc8b0debab6153f430ddd05ec399970be38b9d9ea231160c7dc13a5666923c254b4f831908037e7b36cbb5d1a
+  checksum: 10c0/64373ff688b39e00dfb2bdf765a2eb717a325cac6e0e22f379dce1b9e0a429ab583d9f99a1163a3148421861b67eaf0f653d1fa5da1690b3e4cf3c6a29b76add
   languageName: node
   linkType: hard
 
@@ -6624,7 +6632,7 @@ __metadata:
   languageName: node
   linkType: hard
 
-"tough-cookie@npm:^6.1.0":
+"tough-cookie@npm:^6.1.1":
   version: 6.1.1
   resolution: "tough-cookie@npm:6.1.1"
   dependencies:
@@ -7040,14 +7048,14 @@ __metadata:
   languageName: node
   linkType: hard
 
-"whatwg-url@npm:^17.3.1":
-  version: 17.3.1
-  resolution: "whatwg-url@npm:17.3.1"
+"whatwg-url@npm:^17.3.2":
+  version: 17.3.2
+  resolution: "whatwg-url@npm:17.3.2"
   dependencies:
     "@exodus/bytes": "npm:^1.16.0"
     tr46: "npm:^7.0.0"
     webidl-conversions: "npm:^8.0.1"
-  checksum: 10c0/bcd064aee3c86c8fa6514b57768fac99c916f8b327b18c73645121ab437022061cbf5377d348c20a436db028b33a2e93106a65adbf968a1dded69d1654952788
+  checksum: 10c0/fc449ed5d7dad8986757edfb61a8d24af84bb5fdafbecf9d0013c5d3fdaabad303a9f5c3a3578d001683cdb0b3ad110630927237de01ff830edd5575c246e93c
   languageName: node
   linkType: hard
 
