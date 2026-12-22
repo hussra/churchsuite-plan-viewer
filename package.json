@@ -63,7 +63,6 @@
         "undici": "^8.14.1"
     },
     "resolutions": {
-        "cross-spawn": "^7.1.1",
         "css-what": "^8.1.0",
         "extract-zip": "npm:@electron-internal/extract-zip@^1.0.3",
         "fast-uri": "^3.1.9",
