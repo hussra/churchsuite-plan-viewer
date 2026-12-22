@@ -6527,7 +6527,7 @@ __metadata:
   languageName: node
   linkType: hard
 
-"terser@npm:^5.51.3":
+"terser@npm:^5.10.0, terser@npm:^5.15.1, terser@npm:^5.51.0":
   version: 5.51.4
   resolution: "terser@npm:5.51.4"
   dependencies:
