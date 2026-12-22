@@ -6751,14 +6751,14 @@ __metadata:
   languageName: node
   linkType: hard
 
-"undici@npm:^6.29.2":
+"undici@npm:^6.25.0":
   version: 6.29.2
   resolution: "undici@npm:6.29.2"
   checksum: 10c0/40b4a86b81214203447e51cba89a6185ff2fb9fe5b75cf0b00b2a4121e9016f90497e432508d63dd0aa1bf3d703572c5939a212bb27b06dbae6c8cd46094bc13
   languageName: node
   linkType: hard
 
-"undici@npm:^7.30.1":
+"undici@npm:^7.24.4":
   version: 7.30.5
   resolution: "undici@npm:7.30.5"
   checksum: 10c0/3000e8484da4425ebd5bdef83f9af3c6a0aef8e42186ffb61adaae4cb64040a3806c838c8d36f320e65d825865c0d33d150778265f451f5000a729481787662c
