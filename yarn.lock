@@ -3938,7 +3938,7 @@ __metadata:
   languageName: node
   linkType: hard
 
-"http-proxy-middleware@npm:^2.0.12":
+"http-proxy-middleware@npm:^2.0.9":
   version: 2.0.12
   resolution: "http-proxy-middleware@npm:2.0.12"
   dependencies:
