@@ -5554,7 +5554,7 @@ __metadata:
   languageName: node
   linkType: hard
 
-"postcss@npm:^8.5.23":
+"postcss@npm:^8.4.40":
   version: 8.5.35
   resolution: "postcss@npm:8.5.35"
   dependencies:
