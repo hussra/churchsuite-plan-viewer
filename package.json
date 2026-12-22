@@ -66,7 +66,6 @@
         "css-what": "^8.1.0",
         "glob": "^14.0.6",
         "minimatch": "^11.0.10",
-        "nanoid@npm:^3.3.11": "^3.3.18",
         "parse5": "^8.1.1",
         "picomatch@npm:^2.0.4": "^2.3.2",
         "picomatch@npm:^2.2.1": "^2.3.2",
