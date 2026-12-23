@@ -34,6 +34,10 @@ body {
   scrollbar-gutter: stable;
 }
 
+.darwin #leftmain {
+  padding-right: 1rem;
+}
+
 #configuredContent {
   flex: 1;
   display: flex;

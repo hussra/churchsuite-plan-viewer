@@ -237,6 +237,11 @@ window.electronAPI.onSetLayout(async(layoutId) => {
 const load = async () => {
     // Set up event handlers
 
+    var platform = await window.electronAPI.getPlatform()
+    if (platform === 'darwin') {
+        document.body.classList.add('darwin')
+    }
+
     // Sidebar width adjustment
     var dragging = false
     var windowWidth = await window.electronAPI.getWindowWidth() 

@@ -145,5 +145,9 @@ export async function addIpcHandlers(controller) {
     ipcMain.handle('getWindowWidth', () => {
         return globalThis.mainWindow?.getWidth()
     })
+    
+    ipcMain.handle('getPlatform', () => {
+        return process.platform
+    })
 
 }
