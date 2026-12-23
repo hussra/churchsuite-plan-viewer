@@ -29,6 +29,7 @@ table.plan td,
 table.plan th {
   border: 1px solid grey;
   font-size: 1.2rem;
+  vertical-align: top;
 }
 
 table.plan tr.heading {
@@ -47,4 +48,8 @@ table.plan tr.heading {
   padding: 0.3rem 0.5rem;
   border-radius: 0.8rem;
   vertical-align: 0.1rem;
+}
+
+td.people {
+  white-space: nowrap;
 }

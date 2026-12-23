@@ -75,9 +75,10 @@
           {% for person in item.people -%}
             {{person | personName}}
             {%- if forloop.last == false %}, {% endif %}
-          {% endfor %}
-          {% for note in item.notes -%}
-            {% if note.name == 'People' %}
+          {%- endfor %}
+          {%- for note in item.notes -%}
+            {%- if note.name == 'People' %}
+              {%- if item.people != empty %}, {% endif %}
               {{note.note}}
             {% endif %}
           {% endfor %}
