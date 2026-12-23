@@ -17,6 +17,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - Add logging in development (and optionally in packaged builds) to help in diagnosing issues for other users
 - Use ChurchSuite native sorting where available
 - Minor tweaks to out-of-the-box layouts
+- Ensure drag handle for resizing left pane appears *between* the two panes
 - Dependency updates
 
 ## [v1.5.2] - 2026-10-28
